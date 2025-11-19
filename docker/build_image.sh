@@ -1,0 +1,1 @@
+docker build -t rdn_generation:latest .
